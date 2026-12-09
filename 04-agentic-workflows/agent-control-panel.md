@@ -33,7 +33,7 @@ Agent CANNOT auto-close threads or DM customers.
 
 **Access Control:**
 
-READ: Slack #escalations, Strategy KB, Salesforce ARR. DRAFT: #pm-juno-light-touch-review, Jira stubs only. CANNOT  post outside #pm-juno-light-touch-review.
+READ: Slack #escalations, Strategy KB, Jira. DRAFT: #pm-juno-light-touch-review, Jira stubs only. CANNOT  post outside #pm-juno-light-touch-review.
 
 **Fallback Protocols:**
 
