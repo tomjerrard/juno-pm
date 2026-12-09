@@ -12,7 +12,7 @@ RocketShip PMs face more P0 tickets than they can triage in time. Problem statem
 |---|---|
 | 01 Context | Raw Signals, from Slack, Notion and Jira. Product Strategy One-Pager, Engineering Capacity Note, Product Roadmap |
 | 02 Tools | Read Raw Signals, from Slack, Notion and Jira.  Read Product Strategy One-Pager Read Engineering Capacity Note Read Product Roadmap Read… |
-| 03 Loop | 6 turns. On turn 6 it must return its best determination labelled “turn limit reached,” never a silent truncation. |
+| 03 Loop | 6 turns. On turn 6 it must return its best determination labelled “turn limit reached,” never a silent truncation. | Latency and cost target: Weekly risk summary generated in under 60 seconds at the 95th percentile; single-ticket triage response in under 8 seconds at the 95th percentile. Hard timeout 90 seconds. Cost under $0.50 per weekly summary, reviewed monthly.
 | 04 Memory | Per risk or per week, never per user. The determination and its cited rules persist for the life of the claim |
 | 05 Permissions | read auto · draft auto · write confirm · send blocked |
 | 06 Verification | Every determination must cite at least one house rule clause that appears verbatim in the document pulled this session. |
