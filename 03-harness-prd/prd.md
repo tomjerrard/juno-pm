@@ -16,6 +16,7 @@ RocketShip PMs face more P0 tickets than they can triage in time. Problem statem
 | 04 Memory | Per risk or per week, never per user. The determination and its cited rules persist for the life of the claim |
 | 05 Permissions | read auto · draft auto · write confirm · send blocked |
 | 06 Verification | Every determination must cite at least one house rule clause that appears verbatim in the document pulled this session. |
+07 Context | Sources (read-only): Slack #escalations; Jira tickets; Notion (Product Strategy One-Pager, Engineering Capacity Note, Product Roadmap).
 
 ## 01 Context · Data Requirements
 
