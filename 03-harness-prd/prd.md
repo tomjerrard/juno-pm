@@ -10,7 +10,7 @@ RocketShip PMs face more P0 tickets than they can triage in time. Problem statem
 
 | Surface | Specification |
 |---|---|
-| 01 Context | Raw Signals, from Slack, Notion and Jira. Product Strategy One-Pager, Engineering Capacity Note, Product Roadmap, Sales Pipeline Snapshot |
+| 01 Context | Raw Signals, from Slack, Notion and Jira. Product Strategy One-Pager, Engineering Capacity Note, Product Roadmap |
 | 02 Tools | Read Raw Signals, from Slack, Notion and Jira.  Read Product Strategy One-Pager Read Engineering Capacity Note Read Product Roadmap Read… |
 | 03 Loop | 6 turns. On turn 6 it must return its best determination labelled “turn limit reached,” never a silent truncation. |
 | 04 Memory | Per risk or per week, never per user. The determination and its cited rules persist for the life of the claim |
@@ -21,7 +21,7 @@ RocketShip PMs face more P0 tickets than they can triage in time. Problem statem
 
 **Required sources, and exclusions**
 
-Raw Signals, from Slack, Notion and Jira. Product Strategy One-Pager, Engineering Capacity Note, Product Roadmap, Sales Pipeline Snapshot
+Raw Signals, from Slack, Notion and Jira. Product Strategy One-Pager, Engineering Capacity Note, Product Roadmap
 
 **How fresh must it be**
 
@@ -36,7 +36,6 @@ Read Raw Signals, from Slack, Notion and Jira.
 Read Product Strategy One-Pager
 Read Engineering Capacity Note
 Read Product Roadmap
-Read Sales Pipeline Snapshot
 draft analysis
 draft determination
 Escalate to PM
