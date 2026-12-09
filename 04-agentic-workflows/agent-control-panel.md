@@ -37,7 +37,11 @@ READ: Slack #escalations, Strategy KB, Jira. DRAFT: #pm-juno-light-touch-review,
 
 **Fallback Protocols:**
 
-After 3 failed retrievals, degrade to "cautious mode" (no priorities, just thread links). After 2 tool errors, escalate to PM with full trace.
+Retry: if a tool call fails or returns nothing, retry once.
+Degrade: after a second failure on the same source, continue with the remaining sources and mark the output PARTIAL: [source] unavailable.
+Cautious mode: after 3 failed retrievals in total, stop prioritising. Output only the thread links and ticket keys found, with no scores.
+Escalate: after 2 consecutive tool errors, or at the 90-second timeout, stop and send the PM the full trace with NEED HUMAN.
+A zero-result search counts as a failed retrieval, not "nothing to report", unless the lookup returns an explicit not-found flag.After 3 failed retrievals, degrade to "cautious mode" (no priorities, just thread links). After 2 tool errors, escalate to PM with full trace.
 
 **Checkpoints:**
 
